@@ -2,620 +2,286 @@
 <html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Khaiel — Roblox games that actually blow up</title>
-  <meta name="description" content="I build Roblox games that actually make money, and grow the ones that already exist. 30+ games, 400M+ visits. Full games, growth, thumbnails, monetization and scripting.">
-  <meta name="theme-color" content="#111214">
+  <meta name="description" content="I build Roblox games that actually make money, and grow the ones that already exist. 30+ games, 1B+ visits. Full games, growth, thumbnails, monetization and scripting. Message me on Discord.">
+  <meta name="theme-color" content="#0b0b0b">
   <link rel="canonical" href="https://www.khaieldev.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="I make Roblox games that actually blow up.">
-  <meta property="og:description" content="Got an idea? I'll build it. Already have a game? I'll make it grow. 30+ Roblox games in.">
-  <!-- Social previews need absolute URLs. Update both if you move to a custom domain. -->
+  <meta property="og:description" content="Got an idea? I'll build it. Already have a game? I'll make it grow. Message me on Discord.">
   <meta property="og:url" content="https://www.khaieldev.com/">
   <meta property="og:image" content="https://www.khaieldev.com/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Khaiel","url":"https://www.khaieldev.com/","image":"https://www.khaieldev.com/assets/og.jpg","description":"Roblox game development and growth: full games, growth, thumbnails and trailers, monetization and scripting.","sameAs":["https://www.tiktok.com/@khaieldev"],"areaServed":"Worldwide","makesOffer":{"@type":"Offer","name":"Roblox game audit","description":"I go through your whole game and send you the fixes that will make it more money. 3 fixes or your money back.","price":"49","priceCurrency":"USD","url":"https://www.khaieldev.com/#audit"}}</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Montserrat:wght@600..900&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css?v=202611170250">
-  <script src="assets/js/config.js?v=202611170250"></script>
-  <script>
-    (function () {
-      var d = document.documentElement, c = window.SITE_CONFIG || {}, q = new URLSearchParams(location.search).get("review");
-      d.classList.remove("no-js"); d.classList.add("js");
-      d.dataset.review = q === "1" ? "on" : q === "0" ? "off" : (c.reviewMode ? "on" : "off");
-    })();
-  </script>
-  <script defer src="assets/data/roblox.js?v=202611170250"></script>
-  <script defer src="assets/js/site.js?v=202611170250"></script>
-  <!-- Vercel Web Analytics: visits, referrers, countries. Turn it on in Vercel → Analytics. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/v2.css?v=7">
+  <script src="assets/js/config.js?v=7"></script>
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script defer src="assets/data/roblox.js?v=7"></script>
+  <script defer src="assets/js/v2.js?v=7"></script>
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="robux" viewBox="0 0 16 16"><path d="M8 1.3 13.8 4.65v6.7L8 14.7 2.2 11.35v-6.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><rect x="5.6" y="5.6" width="4.8" height="4.8" rx=".8" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-    <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5c.6 4.6 2.9 7.3 7.5 8-4.6.7-6.9 3.4-7.5 8-.6-4.6-2.9-7.3-7.5-8 4.6-.7 6.9-3.4 7.5-8zM19 15.5c.25 1.9 1.2 3 3 3.25-1.8.25-2.75 1.35-3 3.25-.25-1.9-1.2-3-3-3.25 1.8-.25 2.75-1.35 3-3.25z"/></symbol>
-    <symbol id="discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol>
-  </svg>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-dc" viewBox="0 0 24 24"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.7 12.7 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 9h10v12H9zM5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7Z"/></symbol>
+</svg>
 
-  <header class="header" data-header>
-    <div class="wrap header__inner">
-      <a class="logo" href="#top" aria-label="Khaiel, back to top">
-        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="5" transform="rotate(-8 16 16)" fill="currentColor"/><rect x="12.5" y="12.5" width="7" height="7" rx="1.5" transform="rotate(-8 16 16)" fill="#111214"/></svg>
-        <span>KHAIEL</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="#games">My work</a>
-        <a href="#results">Results</a>
-        <a href="#audit" class="nav__audit">Audit <small>$49</small></a>
-        <a href="#services">Services</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn btn--primary btn--sm header__cta" href="#send">Let's build your game</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn>
-        <span class="sr-only">Menu</span><i></i><i></i>
-      </button>
+<header class="top" data-top>
+  <a class="logo" href="#top"><i></i>KHAIEL</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#results">Results</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn--red btn--sm" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord><svg class="ic"><use href="#i-dc"/></svg>Message me</a>
+</header>
+
+<main>
+
+<section class="hero pz" id="top">
+  <div class="hero__bg" aria-hidden="true" data-hero-bg></div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"><i></i></div>
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <div class="me hi" style="--d:.05s">
+        <img src="assets/img/khaiel-face.jpg" alt="Khaiel" width="56" height="56" style="object-position:50% 50%">
+        <div><b>Khaiel</b><span><i class="dot"></i>DMs open · taking new games</span></div>
+      </div>
+      <h1 class="h1">
+        <span class="ln"><span>I make Roblox</span></span>
+        <span class="ln"><span>games that actually</span></span>
+        <span class="ln"><span class="red">blow up.<i class="ul"></i></span></span>
+      </h1>
+      <p class="lead hi" style="--d:.45s">Got an idea? I'll build it. Already have a game? I'll make it grow. <span data-worked>30+</span> games in, I know what works.</p>
+      <div class="ctas hi" style="--d:.6s">
+        <a class="btn btn--red btn--lg mag" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord><svg class="ic"><use href="#i-dc"/></svg>Message me on Discord <span class="arr">→</span></a>
+        <button class="btn btn--ghost btn--lg mag" type="button" data-copy><svg class="ic"><use href="#i-copy"/></svg><span data-copy-label>Copy @khaieldev</span></button>
+      </div>
+      <p class="fine hi" style="--d:.75s">No Discord? <a href="#contact">Send me your game in 2 boxes ↓</a></p>
     </div>
-  </header>
-  <div class="menu" id="menu" hidden data-menu>
-    <nav aria-label="Menu">
-      <a href="#games">My work</a>
-      <a href="#results">Results</a>
-        <a href="#audit" class="nav__audit">Audit <small>$49</small></a>
-      <a href="#services">Services</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn--primary btn--lg btn--block" href="#send">Let's build your game</a>
-  </div>
-
-  <main id="main">
-
-    <!-- ============================== HERO ============================== -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <a class="creator hero-in" style="--i:0" href="#games">
-            <span class="creator__avatar"><img src="assets/img/khaiel.jpg" width="80" height="80" alt=""></span>
-            <span class="creator__text"><b>Khaiel</b><span><i class="presence"></i>Taking new games</span></span>
-          </a>
-          <h1 class="hero__title hero-in" style="--i:1" id="hero-title">I make Roblox games <span>that actually blow up.</span></h1>
-          <p class="hero__lede hero-in" style="--i:2">Got an idea? I'll build it. Already have a game? I'll make it grow. <span data-worked>30+</span> games in, I know what works.</p>
-          <p class="hero__proof hero-in" style="--i:2" data-live-mini hidden><i class="live"></i><span><b data-live-mini-n>0</b> playing games I've worked on</span></p>
-          <div class="hero__actions hero-in" style="--i:3">
-            <a class="btn btn--primary btn--lg" href="#send" data-cta="hero">
-              <svg class="i i--play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.8v12.4c0 .8.9 1.3 1.6.9l10-6.2c.6-.4.6-1.3 0-1.7l-10-6.2C6.9 2.5 6 3 6 3.8z"/></svg>
-              Let's build your game</a>
-            <a class="link-arrow hero__audit" href="#audit">Or get a <b>$49 audit</b><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-          </div>
-          <ul class="assure hero-in" style="--i:4">
-            <li><span data-proposed>Free audit</span> with any package</li>
-            <li>No payment to send</li>
-          </ul>
-        </div>
-
-        <aside class="livecard hero-in" style="--i:2" aria-label="Games I've worked on, live from Roblox" data-live>
-          <div class="live__top">
-            <span class="live__badge"><i class="live"></i>Live on Roblox</span>
-            <span class="live__updated" data-live-updated></span>
-          </div>
-          <p class="live__count"><b data-live-total>0</b><span>people are playing games I've worked on right now</span></p>
-          <div class="live__stage" data-live-stage></div>
-          <ol class="live__strip" data-live-strip></ol>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ============================== MY GAMES ============================== -->
-    <section class="section games" id="games" aria-labelledby="games-title" data-games>
-      <div class="wrap games__grid">
-        <div class="games__intro rv">
-          <div class="profile">
-            <span class="profile__avatar"><img src="assets/img/khaiel.jpg" width="160" height="160" alt="Khaiel"><i class="presence presence--lg"></i></span>
-            <div>
-              <p class="eyebrow">Who you'll work with</p>
-              <h2 id="games-title">Hey, I'm Khaiel.</h2>
-            </div>
-          </div>
-          <p class="games__bio">I've built, scripted and marketed games for other studios and for myself. I've also launched to an empty server, so I know what doesn't work.</p>
-          <div class="stats" data-stats>
-            <div class="stat" data-stat-for="visits"><span class="stat__label">Total visits</span><b class="stat__num" data-stat="visits">0</b><span class="stat__sub">across games I've worked on</span></div>
-            <div class="stat" data-stat-for="peak"><span class="stat__label" data-peak-label>Peak players</span><b class="stat__num" data-stat="peak">0</b><span class="stat__sub" data-peak-sub>online at once (CCU)</span></div>
-            <div class="stat" data-stat-for="playing"><span class="stat__label"><i class="live"></i>Playing right now</span><b class="stat__num" data-stat="playing">0</b><span class="stat__sub" data-stat-updated>live from Roblox</span></div>
-            <div class="stat" data-stat-for="count"><span class="stat__label">Games worked on</span><b class="stat__num" data-stat="count">0</b><span class="stat__sub" data-count-sub>and counting</span></div>
-          </div>
-          <a class="link-arrow" href="#" data-tiktok hidden>Watch my breakdowns on TikTok
-            <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-        </div>
-
-        <div class="board rv" data-board>
-          <div class="board__head">
-            <span class="board__title"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h10v3a5 5 0 0 1-10 0zM5 4H2.5v1.5A3 3 0 0 0 5 8.4M15 4h2.5v1.5A3 3 0 0 1 15 8.4M8 13h4v3H8zM6 17h8"/></svg>Biggest games I've worked on</span>
-            <span class="board__cols"><span>Visits</span><span data-col2>Peak</span></span>
-          </div>
-          <ol class="board__rows" data-board-rows></ol>
-          <p class="board__foot" data-board-foot>Games I've worked on. Visits and live players come straight from Roblox.</p>
-          <p class="board__example" data-board-example hidden>Example data. Add your games in <code>data/roblox.config.json</code></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== RESULTS ============================== -->
-    <!-- One point: small games can make serious money. Each row reads "this many players → this much money". -->
-    <section class="section results" id="results" aria-labelledby="results-title">
-      <div class="wrap">
-        <header class="head head--center rv">
-          <p class="eyebrow">Results</p>
-          <h2 id="results-title">Small games. <span class="shine">Big money.</span></h2>
-          <p class="sub">Both of these games have under 400 players online. Here's what they make.</p>
-        </header>
-
-        <div class="cases">
-          <!-- a client's game, numbers from its Creator Hub -->
-          <article class="case rv" data-case aria-label="I built the monetization: 377 players online, 34.3K Robux a day, revenue up 289%">
-            <div class="case__top">
-              <p class="case__tag">I built the monetization</p>
-              <p class="case__src">From the game's Creator Hub</p>
-            </div>
-            <div class="case__row">
-              <div class="case__in">
-                <span class="crowd" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-                <p class="case__big"><b data-count="377">377</b></p>
-                <p class="case__lbl">players online</p>
-              </div>
-              <div class="flow" aria-hidden="true"><i class="flow__line"></i><span class="flow__go"><i></i><i></i><i></i><i></i></span></div>
-              <div class="case__out">
-                <p class="case__big case__money"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#robux"/></svg><b data-count="34300" data-delay="400">34.3K</b></p>
-                <p class="case__lbl">Robux a day <span class="case__up">+289%</span></p>
-              </div>
-            </div>
-          </article>
-
-          <!-- one of his own games -->
-          <article class="case case--own rv" data-case aria-label="My own game: 200 players online, $5,000 a month">
-            <div class="case__top">
-              <p class="case__tag">My own game</p>
-            </div>
-            <div class="case__row">
-              <div class="case__in">
-                <span class="crowd" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                <p class="case__big"><b data-count="200">200</b></p>
-                <p class="case__lbl">players online</p>
-              </div>
-              <div class="flow" aria-hidden="true"><i class="flow__line"></i><span class="flow__go"><i></i><i></i><i></i><i></i></span></div>
-              <div class="case__out">
-                <p class="case__big case__money"><b data-count="5000" data-prefix="$" data-delay="400">$5,000</b></p>
-                <p class="case__lbl">a month</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== AUDIT ============================== -->
-    <!-- The $49 audit. The button goes to auditCheckoutUrl in config.js once it's set, otherwise to the form. -->
-    <section class="section audit" id="audit" aria-labelledby="audit-title">
-      <div class="wrap">
-        <div class="offer rv" data-offer>
-          <div class="offer__seal" aria-hidden="true">
-            <svg viewBox="0 0 140 140"><defs><path id="seal-ring" d="M70 70m-55 0a55 55 0 1 1 110 0a55 55 0 1 1-110 0"/></defs><text><textPath href="#seal-ring" textLength="345">OR YOUR MONEY BACK &#8226; OR YOUR MONEY BACK &#8226; </textPath></text></svg>
-            <span><b>3</b>fixes</span>
-          </div>
-          <div class="offer__copy">
-            <p class="eyebrow offer__eyebrow">Game audit</p>
-            <h2 id="audit-title">Find out what your game is <span>missing</span>.</h2>
-            <p class="offer__line">I go through your whole game and send you the fixes that'll make it more money. Back in <span class="nw">24&ndash;48 hours</span>.</p>
-            <ul class="offer__list"><li>Monetization</li><li>Retention</li><li>Thumbnails</li><li>The algorithm</li></ul>
-          </div>
-          <div class="offer__buy">
-            <p class="offer__price"><b>$49</b><span>one time</span></p>
-            <a class="btn btn--primary btn--lg btn--block" href="#send" data-pick-service="Game audit" data-buy-audit>Get my audit<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-            <p class="offer__fine">3 fixes or your money back<br>Free with any package</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== SERVICES ============================== -->
-    <section class="section services" id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <header class="head head--center rv">
-          <p class="eyebrow">Services</p>
-          <h2 id="services-title">Everything your game needs to <span class="shine">take off</span>.</h2>
-          <p class="sub">Pick one, or hand me the whole game.</p>
-        </header>
-
-        <div class="svc-tabs" role="tablist" aria-label="Services" data-svc-tabs hidden></div>
-        <div class="svc-grid" data-svc-grid>
-
-          <article class="svc rv" data-tab="Full game">
-            <div class="svc__vis vig v-mosaic" aria-hidden="true" data-vis="mosaic">
-              <div class="v-mosaic__frame">
-                <div class="v-mosaic__tiles" data-mosaic></div>
-                <span class="v-pill"><span class="v-pill__a">Building</span><span class="v-pill__b">Live on Roblox</span><i></i></span>
-                <div class="v-cap" data-mosaic-cap><img alt="" width="30" height="30"><span><b></b><small></small></span></div>
-              </div>
-            </div>
-            <div class="svc__body">
-              <h3>Full game</h3>
-              <p class="svc__pitch">Got an idea? I'll build the whole game and launch it.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$1,500</span><em>/game</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Full game">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="svc rv" data-tab="Growth">
-            <div class="svc__vis vig v-rank" aria-hidden="true" data-vis="rank">
-              <div class="v-win">
-                <div class="v-win__bar"><span>Most played right now</span><em class="v-live"><i class="live"></i>Live</em></div>
-                <ol class="v-rank__list" data-rank></ol>
-              </div>
-            </div>
-            <div class="svc__body">
-              <h3>Growth</h3>
-              <p class="svc__pitch">More clicks, longer sessions, and players who actually come back.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$500</span><em>/sprint</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Growth &amp; algorithm">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="svc rv" data-tab="Thumbnails">
-            <div class="svc__vis vig v-ab" aria-hidden="true" data-vis="ab">
-              <div class="v-ab__pair" data-ab>
-                <div class="v-ab__card">
-                  <div class="v-thumb"><img alt="" width="768" height="432"></div>
-                  <div class="v-ab__meta"><span>A</span><i></i></div>
-                </div>
-                <div class="v-ab__card is-b">
-                  <div class="v-thumb"><img alt="" width="768" height="432"></div>
-                  <div class="v-ab__meta"><span>B</span><i></i></div>
-                  <span class="v-ab__win">Main thumbnail</span>
-                </div>
-              </div>
-              <p class="v-ab__label" data-ab-cap><img alt="" width="18" height="18"><span></span></p>
-            </div>
-            <div class="svc__body">
-              <h3>Thumbnails &amp; trailers</h3>
-              <p class="svc__pitch">Icons, thumbnails and trailers that get the click.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$49</span><em>/asset</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Thumbnails &amp; trailers">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="svc rv" data-tab="Monetization">
-            <div class="svc__vis vig v-shop" aria-hidden="true" data-vis="shop">
-              <div class="v-win v-store">
-                <div class="v-win__bar"><span class="v-store__title"><img alt="" width="18" height="18" data-store-icon><span data-store-name></span></span><em data-store-count></em></div>
-                <div class="v-store__grid" data-store></div>
-                <div class="v-prompt" data-prompt>
-                  <p class="v-prompt__head">Buy item</p>
-                  <div class="v-prompt__item"><img alt="" width="44" height="44"><span><b></b><span class="v-rbx"><svg viewBox="0 0 16 16"><use href="#robux"/></svg><span></span></span></span></div>
-                  <span class="v-prompt__btn"><span class="v-prompt__a">Buy</span><span class="v-prompt__b">Purchased</span></span>
-                </div>
-              </div>
-              <svg class="v-cursor" viewBox="0 0 24 24" data-cursor><path d="M5.5 3.2 19 11.6l-6.3 1.4-3.2 5.8z"/></svg>
-            </div>
-            <div class="svc__body">
-              <h3>Monetization</h3>
-              <p class="svc__pitch">More Robux from the players you already have. No pay-to-win.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$300</span><em>/sprint</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Monetization">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="svc rv" data-tab="Scripting">
-            <div class="svc__vis vig v-code" aria-hidden="true" data-vis="code">
-              <div class="v-studio">
-                <div class="v-studio__tabs"><span class="is-on"><i></i>BadgeHandler</span><span><i></i>PlayerData</span></div>
-                <pre class="v-code__src" data-code><span class="ln"><span class="k">local</span> Badges = <span class="g">game</span>:<span class="f">GetService</span>(<span class="s">"BadgeService"</span>)</span><span class="ln"><span class="k">local</span> Players = <span class="g">game</span>:<span class="f">GetService</span>(<span class="s">"Players"</span>)</span><span class="ln"> </span><span class="ln">Players.PlayerAdded:<span class="f">Connect</span>(<span class="k">function</span>(player)</span><span class="ln">  <span class="k">local</span> data = PlayerData.<span class="f">load</span>(player)</span><span class="ln">  <span class="k">if</span> data.firstJoin <span class="k">then</span></span><span class="ln">    Badges:<span class="f">AwardBadge</span>(player.UserId, BADGE)</span><span class="ln">  <span class="k">end</span></span><span class="ln"><span class="k">end</span>)</span></pre>
-              </div>
-              <div class="v-badge" data-badge><img alt="" width="44" height="44"><span><small>Badge awarded</small><b></b><em></em></span></div>
-            </div>
-            <div class="svc__body">
-              <h3>Scripting</h3>
-              <p class="svc__pitch">Pets, trading, data saving, anti-exploit. Whatever you need built.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$75</span><em>/task</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Scripting &amp; systems">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="svc svc--star rv" data-tab="Partner">
-            <div class="svc__vis vig v-upd" aria-hidden="true" data-vis="updates">
-              <div class="v-win">
-                <div class="v-win__bar"><span>Updated in the last 7 days</span><em class="v-live" data-upd-count></em></div>
-                <div class="v-upd__days" data-upd></div>
-                <p class="v-upd__foot" data-upd-foot><img alt="" width="18" height="18"><span></span></p>
-              </div>
-            </div>
-            <div class="svc__body">
-              <h3>Growth partner</h3>
-              <p class="svc__pitch">I run your updates, events and marketing every single week.</p>
-              <div class="svc__foot">
-                <span class="svc__price"><small>Starting from</small><span><span data-proposed>$2,000</span><em>/month</em></span></span>
-                <a class="svc__cta" href="#send" data-pick-service="Growth partner">I want this<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
-              </div>
-            </div>
-          </article>
-        </div>
-        <div class="svc-strip rv">
-          <p><b>Not sure what you need?</b> Start with the <a href="#audit">$49 game audit</a>. If I don't find 3 fixes worth doing, you get your money back.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== FAQ ============================== -->
-    <section class="section faq" id="faq" aria-labelledby="faq-title">
-      <div class="wrap faq__grid">
-        <header class="head rv">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-title">Quick answers.</h2>
-        </header>
-        <div class="qa-list rv">
-          <div class="qa">
-            <h3><button type="button" aria-expanded="false">How much does it cost?<i aria-hidden="true"></i></button></h3>
-            <div class="qa__a"><div><p>Starting prices are on each service. You get a <span data-proposed>free audit</span> first, then one fixed price before I start anything. Just the audit is <span data-proposed>$49</span>, money back if I don't find 3 fixes worth doing.</p></div></div>
-          </div>
-          <div class="qa">
-            <h3><button type="button" aria-expanded="false">Can you guarantee my game blows up?<i aria-hidden="true"></i></button></h3>
-            <div class="qa__a"><div><p>Nobody can, and anyone who says they can is lying to you. What I guarantee is the work and the deadline.</p></div></div>
-          </div>
-          <div class="qa">
-            <h3><button type="button" aria-expanded="false">I don't have a game yet. Can you still help?<i aria-hidden="true"></i></button></h3>
-            <div class="qa__a"><div><p>Yeah, that's a lot of what I do. Send me the idea instead of a link.</p></div></div>
-          </div>
-          <div class="qa">
-            <h3><button type="button" aria-expanded="false">Is my game safe with you?<i aria-hidden="true"></i></button></h3>
-            <div class="qa__a"><div><p>I'll never ask for your password. You add me to a copy of your place, and your game and code stay yours.</p></div></div>
-          </div>
-          <div class="qa">
-            <h3><button type="button" aria-expanded="false">I'm under 18. Can I still send my game?<i aria-hidden="true"></i></button></h3>
-            <div class="qa__a"><div><p>Yeah, for sure. If it turns into paid work, <span data-proposed>a parent just has to be okay with it</span>.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== SEND ============================== -->
-    <section class="send" aria-labelledby="send-title">
-      <div class="wall" aria-hidden="true" data-wall>
-        <div class="wall__tilt">
-          <div class="wall__row" data-wall-row></div>
-          <div class="wall__row wall__row--rev" data-wall-row></div>
-        </div>
-      </div>
-      <div class="wrap">
-        <header class="send__head rv" id="send">
-          <p class="eyebrow">Let's work</p>
-          <h2 id="send-title">Let's make it take off.</h2>
-          <p class="sub">Takes 2 minutes. I'll get back to you fast with a plan.</p>
-        </header>
-
-        <div class="send__grid">
-        <div class="send__card rv">
-          <form class="form" id="form" novalidate data-form>
-            <div class="form__top">
-              <ol class="form__steps" aria-hidden="true">
-                <li class="is-on"><i></i><span>Needs</span></li>
-                <li><i></i><span>Game</span></li>
-                <li><i></i><span>Details</span></li>
-                <li><i></i><span>Contact</span></li>
-              </ol>
-              <p class="form__count" aria-live="polite" data-step-count>Step 1 of 4</p>
-            </div>
-
-            <div class="form__body" data-form-body>
-              <fieldset class="fstep is-on" data-fstep="1">
-                <legend class="fstep__q">What can I help with?</legend>
-                <p class="fstep__sub">Pick as many as you like. <b data-pick-count></b></p>
-                <div class="picks">
-                  <label class="pick"><input type="checkbox" name="service" value="Full game"><span><i><svg viewBox="0 0 24 24"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg></i>Full game</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Growth &amp; algorithm"><span><i><svg viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i>Growth &amp; algorithm</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Thumbnails &amp; trailers"><span><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i>Thumbnails &amp; trailers</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Monetization"><span><i><svg viewBox="0 0 16 16"><use href="#robux"/></svg></i>Monetization</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Scripting &amp; systems"><span><i><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></i>Scripting &amp; systems</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Growth partner"><span><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i>Growth partner</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Game audit"><span><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></i>Audit ($49)</span></label>
-                  <label class="pick"><input type="checkbox" name="service" value="Coaching"><span><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Coaching</span></label>
-                  <label class="pick pick--wide"><input type="checkbox" name="service" value="Something else"><span><i><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></i>Something else</span></label>
-                </div>
-              </fieldset>
-
-              <fieldset class="fstep" data-fstep="2">
-                <legend class="fstep__q">Tell me about your game</legend>
-                <div class="seg" role="radiogroup" aria-label="Do you have a game yet?">
-                  <label><input type="radio" name="no_game" value="" checked><span>I have a game</span></label>
-                  <label><input type="radio" name="no_game" value="Starting from an idea" data-no-game><span>Just an idea</span></label>
-                </div>
-                <div class="field" data-when="game">
-                  <label for="f-link">Roblox game link</label>
-                  <div class="linkbox">
-                    <input id="f-link" name="game_link" type="url" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" placeholder="roblox.com/games/…">
-                    <button class="linkbox__paste" type="button" data-paste hidden>Paste</button>
-                  </div>
-                  <p class="field__hint" data-link-hint>From the address bar, or Share → Copy link.</p>
-                </div>
-                <div class="field" data-when="idea">
-                  <label for="f-idea">Your idea <span class="opt">Optional</span></label>
-                  <textarea id="f-idea" name="idea" rows="3" placeholder="e.g. A pet simulator where you hatch eggs to unlock new worlds."></textarea>
-                </div>
-              </fieldset>
-
-              <fieldset class="fstep" data-fstep="3">
-                <legend class="fstep__q">A few details</legend>
-                <p class="fstep__sub">All optional. It helps me reply with something useful.</p>
-                <div class="field" data-when="game">
-                  <span class="label" id="l-problem">What's holding it back?</span>
-                  <div class="chips chips--grid" role="group" aria-labelledby="l-problem">
-                    <label class="chip"><input type="checkbox" name="problem" value="click"><span>Nobody clicks</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="hook"><span>Quit in minute 1</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="loop"><span>Bored fast</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="d1"><span>Don't come back</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="d7"><span>Gone in a week</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="spend"><span>Nobody buys</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="new"><span>Not out yet</span></label>
-                    <label class="chip"><input type="checkbox" name="problem" value="unsure"><span>Not sure</span></label>
-                  </div>
-                </div>
-                <div class="field">
-                  <span class="label" id="l-budget">Budget</span>
-                  <div class="chips chips--grid chips--budget" role="radiogroup" aria-labelledby="l-budget">
-                    <label class="chip"><input type="radio" name="budget" value="Under $200"><span>$0–200</span></label>
-                    <label class="chip"><input type="radio" name="budget" value="$200–$1K"><span>$200–1K</span></label>
-                    <label class="chip"><input type="radio" name="budget" value="$1K–$5K"><span>$1K–5K</span></label>
-                    <label class="chip"><input type="radio" name="budget" value="$5K–$15K"><span>$5K–15K</span></label>
-                    <label class="chip"><input type="radio" name="budget" value="$15K+"><span>$15K+</span></label>
-                  </div>
-                </div>
-                <details class="extras" data-when="game">
-                  <summary>Add your numbers</summary>
-                  <div>
-                    <p class="numbers__hint">Creator Hub → your game → Analytics. Rough is fine.</p>
-                    <div class="numbers__grid">
-                      <div class="field"><label for="m-dau">Daily players</label><input id="m-dau" name="m_dau" inputmode="numeric" autocomplete="off" placeholder="e.g. 300"></div>
-                      <div class="field"><label for="m-session">Avg. session (min)</label><input id="m-session" name="m_session_min" inputmode="decimal" autocomplete="off" placeholder="e.g. 8"></div>
-                      <div class="field"><label for="m-d1">D1 retention %</label><input id="m-d1" name="m_d1" inputmode="decimal" autocomplete="off" placeholder="e.g. 6"></div>
-                      <div class="field"><label for="m-d7">D7 retention %</label><input id="m-d7" name="m_d7" inputmode="decimal" autocomplete="off" placeholder="e.g. 1.5"></div>
-                      <div class="field field--wide"><label for="m-payer">Payer conversion %</label><input id="m-payer" name="m_payer" inputmode="decimal" autocomplete="off" placeholder="e.g. 0.8"></div>
-                    </div>
-                  </div>
-                </details>
-              </fieldset>
-
-              <fieldset class="fstep" data-fstep="4">
-                <legend class="fstep__q">Where should I reply?</legend>
-                <p class="fstep__sub">Discord or email, whichever you check more.</p>
-                <div class="field">
-                  <label for="f-discord">Discord username</label>
-                  <div class="iconput">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#discord"/></svg>
-                    <input id="f-discord" name="discord" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" placeholder="yourname">
-                  </div>
-                </div>
-                <div class="field">
-                  <label for="f-email">Email</label>
-                  <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send" placeholder="you@example.com">
-                </div>
-                <details class="extras">
-                  <summary>Add your name or a note</summary>
-                  <div>
-                    <div class="field">
-                      <label for="f-name">Name</label>
-                      <input id="f-name" name="name" type="text" autocomplete="nickname" enterkeyhint="next" placeholder="What should I call you?">
-                    </div>
-                    <div class="field">
-                      <label for="f-notes">Anything else?</label>
-                      <textarea id="f-notes" name="notes" rows="3" placeholder="e.g. Need a trailer for next week's update."></textarea>
-                    </div>
-                  </div>
-                </details>
-              </fieldset>
-            </div>
-
-            <input type="hidden" name="source" data-h-source>
-            <!-- spam trap: people never see this box, bots fill it in -->
-            <div class="trap" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
-            <p class="form__error" role="alert" data-form-error></p>
-
-            <div class="form__nav">
-              <button type="button" class="btn btn--ghost form__back" data-prev hidden aria-label="Back">
-                <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5m4-4-4 4 4 4"/></svg></button>
-              <button type="button" class="btn btn--primary" data-next><span>Continue</span>
-                <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></button>
-              <button type="submit" class="btn btn--primary" data-submit hidden><span>Send it</span>
-                <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></button>
-            </div>
-          </form>
-
-          <div class="done" data-done hidden tabindex="-1">
-            <div class="done__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M14 24.5 21 31l13-14"/></svg></div>
-            <h3 data-done-title>Got it. Your game is in the queue.</h3>
-            <p data-done-text>I'll get back to you at <b data-done-email></b> right away. Nothing is charged until you approve a price.</p>
-            <div class="done__fallback" data-fallback hidden>
-              <p>That didn't go through on my end. Copy your answers and send them to me on Discord instead.</p>
-              <div class="done__actions">
-                <button type="button" class="btn btn--ghost" data-copy>Copy my answers</button>
-                <a class="btn btn--discord" data-mailto href="#" target="_blank" rel="noopener">Open Discord</a>
-              </div>
-            </div>
-          </div>
-          <noscript><p class="noscript">This form needs JavaScript. Please enable it, or message me on Discord.</p></noscript>
-        </div>
-
-        <div class="send__or" aria-hidden="true"><span>or</span></div>
-
-        <aside class="dc rv" aria-labelledby="dc-title">
-          <p class="dc__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#discord"/></svg>Skip the form</p>
-          <h3 class="dc__title" id="dc-title">Rather just DM me?</h3>
-          <p class="dc__sub">Faster than the form. I reply right there.</p>
-
-          <a class="dc__card" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord-card>
-            <span class="dc__glare" aria-hidden="true"></span>
-            <span class="dc__banner" aria-hidden="true"><i></i><i></i><i></i><svg viewBox="0 0 24 24"><use href="#discord"/></svg></span>
-            <span class="dc__head">
-              <span class="dc__avatar" aria-hidden="true"><img src="assets/img/khaiel.jpg" alt="" width="80" height="80"><i></i></span>
-              <span class="dc__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#discord"/></svg>Discord</span>
-            </span>
-            <span class="dc__who"><b>Khaiel</b><small data-discord-user hidden></small></span>
-            <span class="dc__meta"><span><i class="dc__dot"></i>DMs open</span><span>Roblox dev · <span data-worked>30+</span> games</span></span>
-            <span class="dc__typing" aria-hidden="true"><span><i></i><i></i><i></i></span>Your message goes straight to me</span>
-            <span class="dc__btn">Message me on Discord<svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5m-7 0h7v7"/></svg></span>
-          </a>
-          <button class="dc__copy" type="button" data-copy-discord hidden><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="2"/><path d="M13 4.5H6A1.5 1.5 0 0 0 4.5 6v7"/></svg><span>Copy username</span></button>
-
-          <ul class="dc__rows" data-contact-rows hidden>
-            <li data-row-email hidden><a href="#" data-email><span>Email</span><b data-email-text></b></a></li>
-            <li data-row-tiktok hidden><a href="#" data-tiktok><span>TikTok</span><b>Watch my breakdowns</b></a></li>
-          </ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <div class="footer__brand">
-        <a class="logo" href="#top" aria-label="Khaiel, back to top">
-          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="5" transform="rotate(-8 16 16)" fill="currentColor"/><rect x="12.5" y="12.5" width="7" height="7" rx="1.5" transform="rotate(-8 16 16)" fill="#111214"/></svg>
-          <span>KHAIEL</span>
-        </a>
-        <p>Roblox development and growth.</p>
-      </div>
-      <nav class="footer__nav" aria-label="Footer">
-        <a href="#games">My work</a>
-        <a href="#results">Results</a>
-        <a href="#audit" class="nav__audit">Audit <small>$49</small></a>
-        <a href="#services">Services</a>
-        <a href="#faq">FAQ</a>
-        <a href="#" data-tiktok hidden>TikTok</a>
-        <a href="#" data-discord hidden>Discord</a>
-        <a href="#" data-email hidden>Email</a>
-      </nav>
+    <div class="deck hi" style="--d:.5s" data-deck>
+      <div class="deck__in" data-deck-in></div>
+      <div class="deck__foot"><span><i class="dot"></i>NOW PLAYING · LIVE FROM ROBLOX</span><span data-deck-n>1 / 5</span><b class="deck__bar"><i data-deck-bar></i></b></div>
     </div>
-    <p class="wrap footer__legal">© <span data-year>2026</span> Khaiel. Not affiliated with Roblox Corporation.</p>
-  </footer>
-
-  <div class="dock" data-dock aria-hidden="true">
-    <a class="btn btn--primary btn--lg btn--block" href="#send" tabindex="-1">Let's build your game
-      <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
   </div>
+  <div class="stats" data-stats>
+    <div class="wrap stats__in">
+      <div class="stat"><small>Total visits</small><b data-stat="visits">0</b><span>across games I've worked on</span></div>
+      <div class="stat"><small>Favorites</small><b data-stat="favs">0</b><span>players who saved these games</span></div>
+      <div class="stat stat--live"><small><i class="dot"></i>Playing right now</small><b data-stat="live">0</b><span>live from Roblox</span></div>
+      <div class="stat"><small>Games worked on</small><b data-stat="count">0</b><span>built, scripted or grown</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="belts pz" aria-label="Games I've worked on" data-belts>
+  <div class="belt" data-belt="0"></div>
+  <div class="belt belt--rev" data-belt="1"></div>
+</section>
+
+<section class="sec pz" id="work">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <p class="kick" data-scramble>Track record</p>
+      <h2>Biggest games I've worked on.</h2>
+      <p class="sub">Visits and live players come straight from Roblox<span data-ago></span>.</p>
+    </div>
+    <div class="board" data-rv data-board>
+      <div class="bh"><span>#</span><span>Game</span><span class="bc"></span><span class="r">Visits</span><span class="r">Playing</span></div>
+      <div data-rows></div>
+    </div>
+  </div>
+  <div class="peek" aria-hidden="true" data-peek><img alt=""></div>
+</section>
+
+<section class="sec pz" id="results">
+  <div class="wrap">
+    <div class="head head--c" data-rv>
+      <p class="kick" data-scramble>Results</p>
+      <h2>Small games. Big money.</h2>
+      <p class="sub">This game has under 400 players online. Here's what it makes a month.</p>
+    </div>
+    <div class="cases cases--one">
+      <article class="case spot" data-rv>
+        <div class="case__top"><span>I built the monetization</span><span>From the game's Creator Hub</span></div>
+        <div class="flow">
+          <div><div class="n" data-count="377">377</div><small>players online</small></div>
+          <div class="pipe" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
+          <div class="r"><div class="n red" data-count="3910" data-fmt="$">$3,910</div><small>a month <em class="badge">+289%</em></small></div>
+        </div>
+        <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 90 27v46L50 96 10 73V27z"/><path d="M50 26 71 38v24L50 74 29 62V38z"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec pz" id="pricing">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <p class="kick" data-scramble>Pricing</p>
+      <h2>Pick what your game needs.</h2>
+      <p class="sub">Starting prices below. Message me and you get one fixed price before I start anything.</p>
+    </div>
+    <div class="plans" data-plans>
+      <article class="plan spot" data-rv>
+        <div class="vis build" aria-hidden="true" data-build>
+          <div class="build__zoom" data-build-zoom><img alt="" data-build-img><div class="build__soft"><img alt="" data-build-soft></div></div>
+          <div class="build__grid"></div>
+          <span class="build__lb build__lb--a">Building…</span>
+          <span class="build__lb build__lb--b"><i class="dot"></i>Live on Roblox</span>
+          <span class="build__cap" data-build-cap></span>
+          <b class="build__bar"><i></i></b>
+        </div>
+        <div class="plan__b">
+          <p class="kick kick--sm">Build it</p>
+          <h3>Full game</h3>
+          <p>Got an idea? I'll build the whole game and launch it.</p>
+          <div class="from"><small>From</small><b>$499</b><span>/game</span></div>
+          <a class="btn btn--ghost btn--row" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>Message me about this <span>→</span></a>
+        </div>
+      </article>
+      <article class="plan plan--hot spot" data-rv style="--d:.1s">
+        <div class="vis shop" aria-hidden="true" data-shop>
+          <div class="shop__head"><span data-shop-name>Game passes</span><span>Store</span></div>
+          <div class="shop__grid" data-shop-grid></div>
+          <div class="shop__toast"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Purchased</div>
+          <svg class="shop__cursor" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>
+        </div>
+        <div class="plan__b">
+          <p class="kick kick--sm">Grow it</p>
+          <h3>Growth</h3>
+          <p>More clicks, longer sessions, more Robux, and players who actually come back.</p>
+          <ul class="menu">
+            <li><span>Thumbnails &amp; trailers</span><b>$49/asset</b></li>
+            <li><span>Monetization</span><b>$300/sprint</b></li>
+            <li><span>Growth sprint</span><b>$500/sprint</b></li>
+          </ul>
+          <div class="from"><small>From</small><b>$49</b><span>/asset</span></div>
+          <a class="btn btn--red btn--row" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>Message me about this <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="plan spot" data-rv style="--d:.2s">
+        <div class="vis code" aria-hidden="true" data-code>
+          <div class="code__tab"><i></i><i></i><i></i><span>BadgeHandler.lua</span></div>
+          <div class="code__body" data-code-body></div>
+          <div class="code__badge" data-code-badge><img alt=""><div><b>Badge awarded</b><span data-code-badge-t></span></div></div>
+        </div>
+        <div class="plan__b">
+          <p class="kick kick--sm">Fix it</p>
+          <h3>Scripting</h3>
+          <p>Pets, trading, data saving, anti-exploit. Whatever you need built.</p>
+          <div class="from"><small>From</small><b>$75</b><span>/task</span></div>
+          <a class="btn btn--ghost btn--row" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>Message me about this <span>→</span></a>
+        </div>
+      </article>
+    </div>
+    <div class="swipe" aria-label="Pricing cards">
+      <div class="swipe__dots" data-swipe-dots><button type="button" class="on" aria-label="Show Build it"></button><button type="button" aria-label="Show Grow it"></button><button type="button" aria-label="Show Fix it"></button></div>
+      <span class="swipe__hint">Swipe →</span>
+    </div>
+    <div class="partner" data-rv>
+      <div>
+        <h3>Want me on your game every week?</h3>
+        <p>Growth partner: I run your updates, events and marketing every single week.</p>
+      </div>
+      <div class="week" aria-hidden="true"><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i></div>
+      <div class="partner__r"><a class="btn btn--red btn--sm" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>Get a quote <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="clients" hidden data-reviews>
+  <div class="wrap">
+    <div class="head" data-rv><p class="kick" data-scramble>Clients</p><h2>What clients say.</h2></div>
+    <div class="reviews" data-review-list></div>
+  </div>
+</section>
+
+<section class="sec pz" id="faq">
+  <div class="wrap faq">
+    <div data-rv><p class="kick" data-scramble>FAQ</p><h2>Quick answers.</h2></div>
+    <div class="qs" data-rv style="--d:.1s">
+      <details class="q"><summary>How do I start?<i></i></summary><p>Message me on Discord with your game link or your idea. I'll reply with a plan and one fixed price.</p></details>
+      <details class="q"><summary>Can you guarantee my game blows up?<i></i></summary><p>Nobody can, and anyone who says they can is lying to you. What I guarantee is the work and the deadline.</p></details>
+      <details class="q"><summary>Is my game safe with you?<i></i></summary><p>I'll never ask for your password. You add me to a copy of your place, and your game and code stay yours.</p></details>
+      <details class="q"><summary>I don't have a game yet. Can you still help?<i></i></summary><p>Yeah, that's a lot of what I do. Send me the idea instead of a link.</p></details>
+      <details class="q"><summary>I'm under 18. Can I still message you?<i></i></summary><p>Yeah, for sure. If it turns into paid work, a parent just has to be okay with it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta pz" id="contact">
+  <div class="wall" aria-hidden="true" data-wall></div>
+  <div class="wrap">
+    <div class="head head--c" data-rv>
+      <p class="kick" data-scramble>Let's go</p>
+      <h2 class="h2xl">Message me.</h2>
+      <p class="sub">Discord is the fastest way. I reply right there.</p>
+    </div>
+    <div class="contact">
+      <aside class="me-card spot" data-rv>
+        <div class="me-card__pic"><img src="assets/img/khaiel-photo.jpg" alt="Khaiel" width="600" height="720"></div>
+        <div class="me-card__b">
+          <div class="me-card__who"><b>Khaiel</b><span><i class="dot"></i>DMs open</span></div>
+          <a class="btn btn--red btn--row btn--lg" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord><span class="ic-l"><svg class="ic"><use href="#i-dc"/></svg>Message me on Discord</span><span>↗</span></a>
+          <button class="btn btn--ghost btn--row" type="button" data-copy><span class="ic-l"><svg class="ic"><use href="#i-copy"/></svg><span data-copy-label>Copy @khaieldev</span></span><span class="mu">Add me</span></button>
+          <a class="btn btn--ghost btn--row" href="https://www.tiktok.com/@khaieldev" target="_blank" rel="noopener" data-tiktok><span class="ic-l"><svg class="ic"><use href="#i-tt"/></svg>DM me on TikTok</span><span>↗</span></a>
+        </div>
+      </aside>
+      <form class="form" data-form data-rv style="--d:.12s" novalidate>
+        <p class="kick kick--sm kick--mu">No Discord? Two boxes.</p>
+        <h3>Send me your game.</h3>
+        <label for="f-game">Your Roblox game link (or your idea)</label>
+        <input id="f-game" name="game" type="text" autocomplete="off" placeholder="roblox.com/games/…" required>
+        <label for="f-contact">Your Discord or email</label>
+        <input id="f-contact" name="contact" type="text" autocomplete="off" placeholder="@yourname or you@email.com" required>
+        <input type="hidden" name="service" data-service>
+        <div class="hp" aria-hidden="true"><label for="f-co">Company</label><input id="f-co" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="form__err" data-err role="alert"></p>
+        <button class="btn btn--red mag" type="submit">Send it <span class="arr">→</span></button>
+        <p class="fine">No payment to send. I'll never ask for your password.</p>
+        <div class="form__done" data-done hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          <h3>Got it. Your game is in the queue.</h3>
+          <p>I'll message you with a plan.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot pz">
+  <p class="mark" data-mark aria-hidden="true">KHAIEL</p>
+  <div class="wrap foot__row">
+    <span>Roblox development and growth. Discord: <b data-discord-user>@khaieldev</b></span>
+    <nav aria-label="Social"><a href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>Discord</a><a href="https://www.tiktok.com/@khaieldev" target="_blank" rel="noopener" data-tiktok>TikTok</a></nav>
+    <span class="foot__legal">© <span data-year>2026</span> Khaiel. Not affiliated with Roblox Corporation.</span>
+  </div>
+</footer>
+
+<div class="dock" data-dock>
+  <a class="dock__main" href="https://discord.com/users/875776204387520552" target="_blank" rel="noopener" data-discord>
+    <img src="assets/img/khaiel-face.jpg" alt="" width="40" height="40">
+    <span><b>Message me</b><small><i class="dot"></i>DMs open on Discord</small></span>
+  </a>
+  <button class="dock__copy" type="button" data-copy aria-label="Copy my Discord username"><svg class="ic"><use href="#i-copy"/></svg></button>
+</div>
 </body>
 </html>
